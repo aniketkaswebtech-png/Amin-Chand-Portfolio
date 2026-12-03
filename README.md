@@ -26,6 +26,7 @@ The build creates static entrypoints for `/`, `/about`, `/services`, `/portfolio
 - 46 projects with category filters, search, empty states and accessible detail dialogs.
 - Upwork client feedback excerpts and profile highlights.
 - Contact brief builder. Details remain in the browser; visitors explicitly copy and share their brief on Upwork.
+- Staggered banner entry, one-time scroll reveals, project/process transitions, hover feedback and a subtle reading progress indicator.
 - Reduced-motion support, keyboard navigation and responsive layouts.
 
 ## Edit
