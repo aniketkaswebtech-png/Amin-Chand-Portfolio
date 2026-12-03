@@ -1,6 +1,6 @@
 # Amin Chand — React portfolio
 
-A seven-page Shopify developer portfolio with an original violet, midnight-blue and coral design, locally hosted fonts, moving skill and project marquees, and a collection of 17 supplied project references.
+A seven-page Shopify developer portfolio with an original violet, midnight-blue and coral design, locally hosted fonts, moving skill and project marquees, and a collection of 46 projects from the user’s portfolios.
 
 ## Run
 
@@ -23,7 +23,7 @@ The build creates static entrypoints for `/`, `/about`, `/services`, `/portfolio
 - Seven distinct pages with client-side navigation and direct URL entrypoints.
 - Persistent light/dark theme and mobile navigation.
 - Continuous skills marquee and a project image marquee with pause/resume controls.
-- 17 project references with category filters, search, empty states and accessible detail dialogs.
+- 46 projects with category filters, search, empty states and accessible detail dialogs.
 - Interactive product bundle and order workflow concepts on the Apps page.
 - Upwork client feedback excerpts and profile highlights.
 - Contact brief builder. Details remain in the browser; visitors explicitly copy and share their brief on Upwork.
@@ -57,13 +57,13 @@ Profile: https://www.upwork.com/freelancers/shopifyexpertonupwork
 
 Feedback/consultation: https://www.upwork.com/services/consultation/development-it-amin-1525054514682306560
 
-Project screenshots, supplied by the user: https://kuldeepak-portfolio.vercel.app/
+Project screenshots, supplied by the user: https://kuldeepak-portfolio.vercel.app/ and https://deeksha-portfolio-seven.vercel.app/
 
 Structure/design reference: https://deeksha-portfolio-seven.vercel.app/
 
-The profile snapshot lists 792 total jobs, 16K hours, 4.8/5 and 590 reviews. These values can change. Client feedback is presented as short excerpts. Project screenshots are from the supplied reference collection, with source attribution. Amin’s role in these projects is not verified; confirm project ownership before presenting them as Amin’s completed client work.
+The profile snapshot lists 792 total jobs, 16K hours, 4.8/5 and 590 reviews. These values can change. Client feedback is presented as short excerpts. The user confirmed that the projects in both supplied portfolios are their work. The collection combines 31 entries from Deeksha and 17 from Kuldeepak, merging the two shared Wired Messenger and Minisport entries into 46 unique projects. Original project URLs are retained where supplied. No additional project clients or outcomes were invented.
 
-The Forme Living storefront is an illustrative interface concept. App demos are illustrative interfaces, not published Shopify apps, and do not connect to external services.
+The hero features the actual Numéroter and Südara project screenshots from the supplied portfolio. App demos are illustrative interfaces, not published Shopify apps, and do not connect to external services.
 
 Editorial photographs from Unsplash:
 
