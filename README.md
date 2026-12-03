@@ -73,3 +73,9 @@ Editorial photographs from Unsplash:
 - Fashion: https://images.unsplash.com/photo-1515886657613-9f3515b0c78f
 
 Original image URLs are `https://images.unsplash.com/photo-<photo identifier>` using the identifiers above. Fonts are Outfit, Plus Jakarta Sans and DM Serif Display from Google Fonts; license files are included beside the font files.
+
+## Vercel deployment
+
+Import `aniketkaswebtech-png/Amin-Chand-Portfolio` in Vercel. The tracked `vercel.json` sets the Vite framework, `npm run build`, `dist` output and SPA deep-link fallback. No environment variables are required.
+
+For a CLI deployment, run `npx vercel login`, followed by `npx vercel --prod`. Project previews and future production builds can be connected to the GitHub repository.
