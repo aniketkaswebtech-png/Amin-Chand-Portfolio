@@ -2,7 +2,7 @@
 export const UPWORK='https://www.upwork.com/freelancers/shopifyexpertonupwork';
 export const CONSULT='https://www.upwork.com/services/consultation/development-it-amin-1525054514682306560';
 export const REFERENCE='https://kuldeepak-portfolio.vercel.app/portfolio';
-export const navItems=[['Home','/'],['About','/about'],['Services','/services'],['Portfolio','/portfolio'],['Apps','/apps'],['Reviews','/reviews'],['Contact','/contact']];
+export const navItems=[['Home','/'],['About','/about'],['Services','/services'],['Portfolio','/portfolio'],['Reviews','/reviews'],['Contact','/contact']];
 export const projects=[
   {
     "id": "deeksha-0",

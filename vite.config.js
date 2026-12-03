@@ -2,7 +2,7 @@
 import react from '@vitejs/plugin-react';
 import fs from 'node:fs';
 import path from 'node:path';
-const pages=['about','services','portfolio','apps','reviews','contact'];
+const pages=['about','services','portfolio','reviews','contact'];
 export default defineConfig({plugins:[react(),{
  name:'static-page-entrypoints',
  closeBundle(){
