@@ -1,5 +1,9 @@
 # Amin Chand — React portfolio
 
+Live website: https://amin-chand-portfolio.vercel.app
+
+Source: https://github.com/aniketkaswebtech-png/Amin-Chand-Portfolio
+
 A six-page Shopify developer portfolio with an original violet, midnight-blue and coral design, locally hosted fonts, moving skill and project marquees, and a collection of 46 projects from the user’s portfolios.
 
 ## Run
@@ -76,6 +80,12 @@ Original image URLs are `https://images.unsplash.com/photo-<photo identifier>` u
 
 ## Vercel deployment
 
-Import `aniketkaswebtech-png/Amin-Chand-Portfolio` in Vercel. The tracked `vercel.json` sets the Vite framework, `npm run build`, `dist` output and SPA deep-link fallback. No environment variables are required.
+Production: https://amin-chand-portfolio.vercel.app
 
-For a CLI deployment, run `npx vercel login`, followed by `npx vercel --prod`. Project previews and future production builds can be connected to the GitHub repository.
+Vercel project: `aniketkaswebtech-2882/amin-chand-portfolio`.
+
+The tracked `vercel.json` sets the Vite framework, `npm run build`, `dist` output and SPA deep-link fallback. No environment variables are required.
+
+The project is deployed through the Vercel CLI. With the existing local project link and authenticated account, deploy updates with `npx vercel --prod`.
+
+GitHub source is pushed to `aniketkaswebtech-png/Amin-Chand-Portfolio`. Automatic deployments require linking the repository in Vercel. The current Vercel account must first have a GitHub Login Connection for this GitHub account; this link has not yet been enabled.
