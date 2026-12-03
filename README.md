@@ -1,40 +1,75 @@
-﻿# Amin Chand — React portfolio
+# Amin Chand — React portfolio
 
-A responsive Shopify developer portfolio built with React, Vite and Lucide icons.
+A seven-page Shopify developer portfolio with an original violet, midnight-blue and coral design, locally hosted fonts, moving skill and project marquees, and a collection of 17 supplied project references.
 
-## Run locally
+## Run
 
 ```sh
 npm install
 npm run dev
 ```
 
-## Production build
+## Build and preview
 
 ```sh
 npm run build
 npm run preview
 ```
 
-Deploy the generated `dist` directory to any static host, including Vercel or Netlify. No environment variables or backend are required.
+The build creates static entrypoints for `/`, `/about`, `/services`, `/portfolio`, `/apps`, `/reviews`, and `/contact`. Upload `dist` to a static host. No environment variables or backend are required.
 
-## Edit content
+## Features
 
-- `src/main.jsx`: project data, services, profile copy, FAQs and contact links.
-- `src/styles.css`: colors, typography, layouts and responsive rules.
-- `public/images`: locally stored project screenshots.
+- Seven distinct pages with client-side navigation and direct URL entrypoints.
+- Persistent light/dark theme and mobile navigation.
+- Continuous skills marquee and a project image marquee with pause/resume controls.
+- 17 project references with category filters, search, empty states and accessible detail dialogs.
+- Interactive product bundle and order workflow concepts on the Apps page.
+- Upwork client feedback excerpts and profile highlights.
+- Contact brief builder. Details remain in the browser; visitors explicitly copy and share their brief on Upwork.
+- Reduced-motion support, keyboard navigation and responsive layouts.
 
-All contact actions link to Amin's supplied Upwork profile or his consultation listing. The portfolio does not collect or pretend to submit form data.
+## Edit
 
-## Content sources
-
-- Profile: https://www.upwork.com/freelancers/shopifyexpertonupwork
-- Consultation: https://www.upwork.com/services/consultation/development-it-amin-1525054514682306560
-- Project imagery, as requested: https://kuldeepak-portfolio.vercel.app/
-- Design reference reviewed: https://deeksha-portfolio-seven.vercel.app/
-
-The profile snapshot lists 792 total jobs, 16K hours, a 4.8 rating and 590 reviews. These figures can change. Project screenshots are from the supplied reference collection; Amin's authorship or role in those projects has not been verified. Attribution appears in the collection and project dialogs. Confirm project ownership and replace descriptions before presenting them as Amin's completed client projects.
+- `src/data.js`: profile links, project entries, services, client feedback and FAQs.
+- `src/pages.jsx`: content and page layouts.
+- `src/components.jsx`: shared navigation, marquees, cards and dialogs.
+- `src/router.jsx`: navigation and route handling.
+- `src/styles.css`: theme, typography and responsive design.
+- `public/images`: locally stored photographs and project screenshots.
+- `public/fonts`: locally hosted Google Fonts and their SIL Open Font Licenses.
 
 ## Verification
 
-Production build and dependency audit were run. Browser visual verification was unavailable because the computer-use preview service could not connect.
+With the dev server running, use:
+
+```sh
+npm run test:ui
+```
+
+The test uses an installed Google Chrome browser. Override `PORTFOLIO_CHROME_PATH` for another compatible Chromium installation, or `PORTFOLIO_BASE_URL` to test a different server.
+
+Browser checks cover all seven pages at 1440, 768, 390 and 320 pixels, image loading, horizontal overflow, project filters/search/dialogs, marquee controls, bundle pricing, workflow simulation, contact briefs, FAQ keyboard interaction, persistent themes, mobile menus and browser history. QA screenshots are written to the ignored `outputs/qa` directory.
+
+## Content and imagery
+
+Profile: https://www.upwork.com/freelancers/shopifyexpertonupwork
+
+Feedback/consultation: https://www.upwork.com/services/consultation/development-it-amin-1525054514682306560
+
+Project screenshots, supplied by the user: https://kuldeepak-portfolio.vercel.app/
+
+Structure/design reference: https://deeksha-portfolio-seven.vercel.app/
+
+The profile snapshot lists 792 total jobs, 16K hours, 4.8/5 and 590 reviews. These values can change. Client feedback is presented as short excerpts. Project screenshots are from the supplied reference collection, with source attribution. Amin’s role in these projects is not verified; confirm project ownership before presenting them as Amin’s completed client work.
+
+The Forme Living storefront is an illustrative interface concept. App demos are illustrative interfaces, not published Shopify apps, and do not connect to external services.
+
+Editorial photographs from Unsplash:
+
+- Interior: https://images.unsplash.com/photo-1600210492486-724fe5c67fb0
+- Product still life: https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd
+- Workspace: https://images.unsplash.com/photo-1497366754035-f200968a6e72
+- Fashion: https://images.unsplash.com/photo-1515886657613-9f3515b0c78f
+
+Original image URLs are `https://images.unsplash.com/photo-<photo identifier>` using the identifiers above. Fonts are Outfit, Plus Jakarta Sans and DM Serif Display from Google Fonts; license files are included beside the font files.
