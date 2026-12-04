@@ -1,4 +1,5 @@
 ﻿import { ShoppingBag, Code2, Palette, Layers3, Gauge, PlugZap, MonitorSmartphone, Workflow } from 'lucide-react';
+export const EMAIL='chandamin084@gmail.com';
 export const UPWORK='https://www.upwork.com/freelancers/shopifyexpertonupwork';
 export const CONSULT='https://www.upwork.com/services/consultation/development-it-amin-1525054514682306560';
 export const REFERENCE='https://kuldeepak-portfolio.vercel.app/portfolio';
